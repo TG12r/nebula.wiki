@@ -8,6 +8,7 @@ Nebula isn't just a music player; it's a statement. We believe that music consum
 In a world of subscriptions and walled gardens, **Nebula** stands apart.
 *   **Truly Free:** Open Source means it belongs to the community.
 *   **Privacy First:** Your listening habits are yours alone.
+*   **Less is Better:** Sometimes (like now) is better to consume the less recurses of the device.
 *   **Aesthetic Perfection:** Inspired by the raw, industrial beauty of CMF and Nothing OS. We don't just play music; we frame it in art.
 
 ---
