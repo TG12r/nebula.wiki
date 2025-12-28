@@ -20,6 +20,6 @@ I'm a **17-year-old developer** with a passion for building things that matter. 
 ---
 
 ### Where to go next?
-*   🚀 **[Rest of the Wiki](https://github.com/TG12r/nebula/wiki)**: Explore all documentation.
-*   🛠 **[Setup Guide](Setup)**: Want to run Nebula locally? Start here.
-*   🎨 **[Design Guidelines](Design-Guidelines)**: Understand the "Dot Matrix" aesthetic.
+*   **[Setup Guide](Setup)**: Want to run Nebula locally? Start here.
+*   **[Design Guidelines](Design-Guidelines)**: Learn how we make things look good.
+*   **[Architecture & Engineering](Architecture)**: : Learn how we make things work.
