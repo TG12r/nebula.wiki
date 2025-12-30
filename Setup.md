@@ -1,3 +1,8 @@
+# Setting Up Nebula For Users
+
+You only need to download the app from the last release on the 
+[releases page](https://github.com/TG12r/nebula/releases).
+
 # Setting Up Nebula For Devs
 
 Ready to dive in? Awesome. Here is how you get **Nebula** running on your local machine.
