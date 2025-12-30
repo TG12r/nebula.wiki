@@ -25,7 +25,13 @@ SUPABASE_ANON_KEY=your_anon_key_here
 ```
 *You can find these keys in your Supabase Dashboard > Project Settings > API.*
 
-### 3. Run it!
+### 3. Generate Code
+Since we use `envied` for secure API keys, you need to generate the config files:
+```bash
+dart run build_runner build -d
+```
+
+### 4. Run it!
 Install dependencies and launch:
 ```
 flutter pub get
