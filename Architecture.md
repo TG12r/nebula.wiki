@@ -41,6 +41,7 @@ The music player is the heart of Nebula, designed to work flawlessly in the back
     *   **`PlayerRepository` (`domain`):**
         *   The clean interface that the App uses.
         *   Abstracts away the complex `AudioService` streams into simple domain streams (`currentTrack`, `isPlaying`, `position`).
+        *   **Queue Management:** Handles logical queue operations like `setQueue` (ordered playback) and `shuffleQueue` (randomized).
 
 ### 3. Permissions (Android)
 To enable background playback on modern Android (14+), we utilize:
