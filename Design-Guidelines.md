@@ -10,7 +10,8 @@ Nebula follows a strict "Industrial/Retro-Futuristic" design language inspired b
 3.  **Visual Elements:**
     *   **GridPainter:** Backgrounds should use the dot grid pattern (`GridPainter`).
     *   **Borders & Boxes:** High contrast, thin strokes (1px), no soft shadows.
-    *   **Widgets:** Use `NebulaInput` and `NebulaButton` from `shared/widgets`.
+    *   **Borders & Boxes:** High contrast, thin strokes (1px), no soft shadows.
+    *   **Widgets:** Use `NebulaInput`, `NebulaButton`, and `NebulaCard` from `shared/widgets`. Consistently use `NebulaScaffold` for page structure.
 
 ### Do's and Don'ts
 *   **Do:** Use uppercase for labels (e.g., "LOGIN", "PLAY").
