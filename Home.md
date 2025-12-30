@@ -11,6 +11,13 @@ In a world of subscriptions and walled gardens, **Nebula** stands apart.
 *   **Less is Better:** Sometimes (like now) is better to consume the less recurses of the device.
 *   **Aesthetic Perfection:** Inspired by the raw, industrial beauty of CMF and Nothing OS. We don't just play music; we frame it in art.
 
+### Key Features
+*   **Cloud Sync:** Powered by Supabase for your profile and playlists.
+*   **Offline Mode:** Download your favorite tracks and listen without internet.
+*   **Background Playback:** Seamless audio service integration on Android, Windows & Linux.
+*   **Favorites & Playlists:** Organize your music your way.
+*   **Desktop Optimized:** Native feel on Windows and Linux, not just a stretched mobile app.
+
 ---
 
 ### Who is behind this?
@@ -22,4 +29,4 @@ I'm a **17-year-old developer** with a passion for building things that matter. 
 ### Where to go next?
 *   **[Setup Guide](Setup)**: Want to run Nebula locally? Start here.
 *   **[Design Guidelines](Design-Guidelines)**: Learn how we make things look good.
-*   **[Architecture & Engineering](Architecture)**: : Learn how we make things work.
+*   **[Architecture & Engineering](Architecture)**: Learn how we make things work.
