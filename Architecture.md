@@ -47,3 +47,17 @@ To enable background playback on modern Android (14+), we utilize:
 *   `FOREGROUND_SERVICE` & `FOREGROUND_SERVICE_MEDIA_PLAYBACK`.
 *   `WAKE_LOCK` to keep the CPU running while screen is off.
 *   **AudioServiceActivity** in `AndroidManifest.xml` to correctly bind the Flutter Engine to the media service.
+
+### 4. Data Persistence & Offline Strategy
+Nebula is designed to work offline.
+*   **Hive:** Used for storing local data like Playlists, Favorites, and Search History. It's fast, NoSQL, and minimal.
+*   **Dio:** Handles file downloads with resilience (pausing/resuming support).
+*   **Offline Mode:** The repository layer automatically switches between Remote sources (YouTube) and Local files based on availability.
+
+### 5. Project Structure
+We follow a feature-first organization inside `lib/features/`:
+*   `auth`: Supabase authentication logic.
+*   `player`: Playback logic and audio handler.
+*   `downloads`: Management of offline content.
+*   `library`: User's local music collection.
+*   `settings`: App configuration.
