@@ -6,6 +6,7 @@ Nebula follows a strict "Industrial/Retro-Futuristic" design language inspired b
 1.  **Monochrome:** The UI is primarily Black & White. Color is used *extremely* sparingly, only for critical actions or errors.
 2.  **Typography:**
     *   **Headlines:** Dot Matrix styles or technical fonts (e.g., Courier New).
+    *   **Action Buttons:** Monospace (Courier New), Uppercase, Technical feel.
     *   **Body:** Clean sans-serif (e.g., Roboto, Inter) for readability.
 3.  **Visual Elements:**
     *   **GridPainter:** Backgrounds should use the dot grid pattern (`GridPainter`).
